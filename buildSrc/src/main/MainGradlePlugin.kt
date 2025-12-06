@@ -1,3 +1,0 @@
-class MainGradlePlugin : Plugin<Project> {
-
-}
